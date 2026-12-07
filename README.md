@@ -2,7 +2,7 @@
 
 <img src="logo.png" width="128" alt="NOTNOT CHEAT logo">
 
-# NOTNOT CHEAT — Unlocked Stardew
+# Stardew Achievement Unlocker
 
 **A portable Stardew Valley achievement unlocker for Steam — one `.exe`, clean dark UI, zero mods.**
 
@@ -17,7 +17,7 @@ No SMAPI, no save editing, no game files touched. It talks straight to your loca
 
 </div>
 
-![NOTNOT CHEAT — main window](preview.png)
+![Stardew Achievement Unlocker — main window](preview.png)
 
 ---
 
