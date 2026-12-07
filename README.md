@@ -19,6 +19,10 @@ No SMAPI, no save editing, no game files touched. It talks straight to your loca
 
 ![Stardew Achievement Unlocker — main window](preview.png)
 
+**Result — all 49 achievements credited to the Steam profile in one click:**
+
+![Steam achievement page showing 49/49 (100%) unlocked](achievements-49-49.jpg)
+
 ---
 
 ## Features
